@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background-color: #c7c97e; /* old paper color */
+
+}
+.heading {
+  background: linear-gradient(135deg, #d4a373, #e9c46a, #f4a261);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-family: 'Georgia', serif;
+}
+.heading img{
+  width: 50px;
+}
+.head {
+  background: linear-gradient(135deg, #d4a373, #e9c46a, #f4a261);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-family: 'Georgia', serif;
+}
+
+.head .title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.head .subtitle {
+  font-size: 1.1rem;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #fff8e7;
+}
+
+.search-box {
+  margin: 20px;
+  text-align: center;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 60%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.plant {
+  background: #fff9f5;
+  border: 2px solid #e6b980;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: 'Georgia', serif;
+}
+
+.plant:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.plant-name {
+  font-size: 1.6rem;
+  color: #6b4226;
+  margin: 0;
+}
+
+.sci-name {
+  display: block;
+  font-size: 0.9rem;
+  color: #a36d4f;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.plant ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.plant ul li {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.plant ul li::marker {
+  color: #d9822b;
+}
+
+@media (min-width: 760px) {
+  .heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .head{
+    width: 100rem;
+  }
+  .plants {
+    width: screen;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .plant {
+    width: 50rem;
+  }
+  .search-box input {
+    width: 20rem;
+  }
+}

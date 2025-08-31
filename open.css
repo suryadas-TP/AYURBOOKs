@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f2e8;
+}
+
+.table {
+    width: 100%;
+    height: 900px;
+    background: #8b5a2b;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image:
+        repeating-linear-gradient(90deg,
+            rgba(255, 255, 255, 0.05) 0px,
+            rgba(255, 255, 255, 0.05) 2px,
+            transparent 2px,
+            transparent 20px),
+        linear-gradient(135deg, #7a4b24, #9c693a);
+    background-size: cover;
+
+    box-shadow:
+        inset 0 8px 20px rgba(255, 255, 255, 0.2),
+        inset 0 -12px 20px rgba(0, 0, 0, 0.4),
+        0 20px 50px rgba(0, 0, 0, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+.table::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 30%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), transparent);
+    pointer-events: none;
+}
+
+.book h1 {
+    /* font-family: "Prata", serif;
+    font-size: 2.8rem;
+    color: #A97142; */
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 5rem;
+    border: 4px solid;
+    padding: 10px;
+    border-color: #8b5a2b;
+    box-shadow: 1px 2px 3px 4px;
+}
+
+.book h1:hover {
+    border: 1px solid;
+    box-shadow: 1px 20px 3px 4px;
+
+
+}
+
+.book a {
+    text-decoration: none;
+    color: #9c693a;
+
+}
+
+.book {
+    width: 600px;
+    height: 800px;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #5a3e2b 0%, #3d2b1f 100%);
+    position: relative;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    border: 2px solid #c2a768;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.8s ease;
+}
+
+
+.book::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -20px;
+    width: 20px;
+    height: 100%;
+    background: linear-gradient(180deg, #3b291b, #2a1d14);
+    border-right: 2px solid #c2a768;
+    box-shadow: inset -3px 0 5px rgba(0, 0, 0, 0.6);
+    border-radius: 4px 0 0 4px;
+}
+
+.book::after {
+    content: "";
+    position: absolute;
+    top: 5px;
+    right: -12px;
+    width: 12px;
+    height: calc(100% - 10px);
+    background: repeating-linear-gradient(180deg,
+            #f5f0d9,
+            #f5f0d9 4px,
+            #e2d7b3 4px,
+            #e2d7b3 5px);
+    border-radius: 0 3px 3px 0;
+    box-shadow: inset -1px 0 2px rgba(0, 0, 0, 0.2);
+}
