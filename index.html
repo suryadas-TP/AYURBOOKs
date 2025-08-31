@@ -6,108 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ＡｙｕｒＢｏｏｋ</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Outfit:wght@100..900&family=Prata&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
     </style>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./open.css">
     <link rel="icon" href="./assets/logo.jpg">
-    <link rel="stylesheet" href="./index.css">
+
 </head>
 
 <body>
-    <nav>
-        <div id="logo">
+    <div class="table">
+        <div class="book">
             <img src="./assets/tree_logo_no_bg.png" alt="logo">
+            <h1><a href="./index1.html">ayurbook</a></h1>
         </div>
-        <h1>ayurbook</h1>
-    </nav>
-    <div id="nav2">
-        <ul>
-            <li><a href="./hair.html">Hair</a></li>
-            <li><a href="./eye.html">Eye</a></li>
-            <li><a href="./skin.html">Skin</a></li>
-            <li><a href="./muscle.html">Muscle</a></li>
-            <li><a href="./stomach.html">Stomach</a></li>
-        </ul>
     </div>
-
-    <!-- //////////////////////body///////////////////////////////// -->
-
-    <section id="body">
-        <img src="./assets/bg-body.avif" alt="bg-body">
-        <div id="body-note">
-            <div id="body-head">
-                <h1>`AyurVeda` </h1>
-                <h2>Ancient Wisdom for Modern Living</h2>
-            </div>
-            <p>Ayurveda, the science of life, has long emphasized the healing properties of plants in maintaining
-                balance and well-being. Our goal is to provide deep knowledge about Ayurvedic herbs that naturally
-                support every part of the body. From plants that strengthen hair and brighten the eyes, to those that
-                rejuvenate the skin, nourish the muscles, and soothe the stomach—each remedy is backed by centuries of
-                tradition. Explore the wisdom of nature and learn how these plants can restore harmony and vitality to
-                your daily life.</p>
-
-            <p>Nature has a remedy for every need, and Ayurveda shows us the way to use it. Here, we share the secrets
-                of Ayurvedic plants that care for your hair, eyes, skin, muscles, and stomach with gentle, natural
-                power. Each plant has its own story and unique benefit, passed down through generations. Join us in
-                discovering how these herbs can bring beauty, health, and balance into your everyday life.</p>
-        </div>
-    </section>
-
-
-    <footer id="main-footer">
-        <div class="footer-container">
-            <div class="footer-about">
-                <h3>About Us</h3>
-                <p>At Aryurbook, we believe in the timeless wisdom of Ayurveda and its power to heal naturally. Our
-                    mission is to share deep knowledge about Ayurvedic plants and their benefits for hair, eyes, skin,
-                    muscles, and overall wellness. Through simple explanations and ancient insights, we help you
-                    reconnect with nature’s remedies and discover the harmony of a healthy lifestyle.</p>
-            </div>
-
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="./products.html">Products</a></li>
-                    <li><a href="./contact.html">Contact</a></li>
-                    <li><a href="./privacy.html">Privacy Policy</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-social">
-                <div>
-                    <h3>Follow Us On</h3>
-                </div>
-
-                <div class="social-links">
-
-                    <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i>
-                        <p>Facebook</p>
-                    </a>
-
-                    <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i>
-                        <p>Instagram</p>
-                    </a>
-
-                    <a href="https://x.com/"><i class="fab fa-twitter"></i>
-                        <p>Twitter</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p></p>
-        </div>
-    </footer>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            document.querySelector(".footer-bottom p").innerHTML =
-                `&copy; ${new Date().getFullYear()} AyurBook  |  All Rights Reserved`;
-        });
-    </script>
-
+    <script src="./index.js"></script>
 </body>
 
 </html>
